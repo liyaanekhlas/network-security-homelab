@@ -26,7 +26,7 @@ This project demonstrates the deployment of a small enterprise network inside a 
 - Dynamic IP allocation via DHCP
 - SMB file sharing
 
-------
+---
 
 ## Server Configuration
 
