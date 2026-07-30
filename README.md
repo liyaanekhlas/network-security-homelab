@@ -25,3 +25,11 @@ This project demonstrates the deployment of a small enterprise network inside a 
 - Internal DNS resolution
 - Dynamic IP allocation via DHCP
 - SMB file sharing
+
+---
+
+## Server Configuration
+
+## Client Validation
+
+## Skills Demonstrated
