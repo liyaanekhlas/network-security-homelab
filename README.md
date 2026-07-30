@@ -3,13 +3,13 @@
 ## Overview
 This project demonstrates the development of a small enterprise network inside a virtualized environment.
 
-The lab consists of 6 virtual machines:
-- **vSwitch** - OpenVSwitch
-- **Server 1** - Router, Firewall, DHCP and DNS
-- **Server 2** - NGINX Web Server
-- **Server 3** - RAID5 Storage and SMB File Server
-- **Client PC1** - VLAN 10
-- **Client PC2** - VLAN 20
+- The lab consists of 6 virtual machines:
+1. **vSwitch** - OpenVSwitch
+2. **Server 1** - Router, Firewall, DHCP and DNS
+3. **Server 2** - NGINX Web Server
+4. **Server 3** - RAID5 Storage and SMB File Server
+5. **Client PC1** - VLAN 10
+6. **Client PC2** - VLAN 20
 
 ## Network Architechture
 | Network | Purpose |
