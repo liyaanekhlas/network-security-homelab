@@ -1,7 +1,7 @@
 # Linux Network Security Homelab
 
 ## Overview
-This project demonstrates the development of a small enterprise network inside a virtualized environment.
+This project demonstrates the deployment of a small enterprise network inside a virtualized environment.
 
 - The lab consists of 6 virtual machines:
 1. **vSwitch** - OpenVSwitch
@@ -18,3 +18,10 @@ This project demonstrates the development of a small enterprise network inside a
 | 192.168.3.0/24 | VLAN 10 |
 | 192.168.4.0/24 | VLAN 20 |
 
+## Security Objectives
+- Network segmentation using VLANs
+- Controlled inter-network routing
+- Network traffic filtering using a firewall
+- Internal DNS resolution
+- Dynamic IP allocation via DHCP
+- SMB file sharing
