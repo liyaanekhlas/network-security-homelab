@@ -12,6 +12,8 @@ The lab consists of 6 virtual machines:
 - **Client PC2** - VLAN 20
 
 ## Network Architechture
+| Network | Purpose |
+|---------|---------|
 | 192.168.1.0/24 | Default Network |
 | 192.168.3.0/24 | VLAN 10 |
 | 192.168.4.0/24 | VLAN 20 |
