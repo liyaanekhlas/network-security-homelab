@@ -28,9 +28,50 @@ This project demonstrates the deployment of a small enterprise network inside a 
 
 ---
 
-## Server Configuration
-![](screenshots/server1/settings.png)
+## Configuration and Validation
+### vSwitch
+![](screenshots/vSwitch/settings.png)
+![](screenshots/vSwitch/settings2.png)
+![](screenshots/vSwitch/settings3.png)
+![](screenshots/vSwitch/settings4.png)
+![](screenshots/vSwitch/config.png)
 
-## Client Validation
+
+### Server 1
+![](screenshots/server1/settings.png)
+![](screenshots/server1/settings2.png)
+![](screenshots/server1/ip.png)
+![](screenshots/server1/iproute.png)
+![](screenshots/server1/hosts.png)
+![](screenshots/server1/firewall.png)
+
+### Server 2
+![](screenshots/server2/settings.png)
+![](screenshots/server2/site.png)
+![](screenshots/server2/html.png)
+![](screenshots/server2/nginx.png)
+![](screenshots/server2/php.png)
+
+### Server 3
+![](screenshots/server3/settings.png)
+![](screenshots/server3/mdadm.png)
+![](screenshots/server3/mdstat.png)
+![](screenshots/server3/smbd.png)
+
+### Client 1
+![](screenshots/client1/settings.png)
+![](screenshots/client1/ip.png)
+![](screenshots/client1/interfaces.png)
+![](screenshots/client1/ping.png)
+![](screenshots/client1/block.png)
+![](screenshots/client1/dns.png)
+
+### Client 2
+![](screenshots/client2/settings.png)
+![](screenshots/client2/ip.png)
+![](screenshots/client2/interfaces.png)
+![](screenshots/client2/ping.png)
+![](screenshots/client2/block.png)
+![](screenshots/client2/dns.png)
 
 ## Skills Demonstrated
