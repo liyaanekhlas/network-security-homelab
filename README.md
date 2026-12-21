@@ -19,7 +19,7 @@ The lab consists of 6 virtual machines:
 | 192.168.4.0/24 | VLAN 20 |
 
 ## Network Topology
-
+![](screenshots/topology)
 
 ## Security Objectives
 - Network segmentation using VLANs
