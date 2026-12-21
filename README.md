@@ -29,7 +29,7 @@ This project demonstrates the deployment of a small enterprise network inside a 
 ---
 
 ## Server Configuration
-![](screenshots/server1/Screenshot 2026-07-07 201202.png)
+![](screenshots/server1/settings.png)
 
 ## Client Validation
 
