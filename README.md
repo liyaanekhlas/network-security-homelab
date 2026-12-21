@@ -36,6 +36,7 @@ This project demonstrates the deployment of a small enterprise network inside a 
 ![](screenshots/vSwitch/settings4.png)
 ![](screenshots/vSwitch/config.png)
 
+---
 
 ### Server 1
 ![](screenshots/server1/settings.png)
@@ -45,6 +46,8 @@ This project demonstrates the deployment of a small enterprise network inside a 
 ![](screenshots/server1/hosts.png)
 ![](screenshots/server1/firewall.png)
 
+---
+
 ### Server 2
 ![](screenshots/server2/settings.png)
 ![](screenshots/server2/site.png)
@@ -52,11 +55,15 @@ This project demonstrates the deployment of a small enterprise network inside a 
 ![](screenshots/server2/nginx.png)
 ![](screenshots/server2/php.png)
 
+---
+
 ### Server 3
 ![](screenshots/server3/settings.png)
 ![](screenshots/server3/mdadm.png)
 ![](screenshots/server3/mdstat.png)
 ![](screenshots/server3/smbd.png)
+
+---
 
 ### Client 1
 ![](screenshots/client1/settings.png)
@@ -65,6 +72,8 @@ This project demonstrates the deployment of a small enterprise network inside a 
 ![](screenshots/client1/ping.png)
 ![](screenshots/client1/block.png)
 ![](screenshots/client1/dns.png)
+
+---
 
 ### Client 2
 ![](screenshots/client2/settings.png)
