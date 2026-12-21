@@ -33,7 +33,8 @@ The lab consists of 6 virtual machines:
 
 ## Configuration and Validation
 ### 1. vSwitch
-- Configured OpenVSwitch 
+- Configured OpenVSwitch
+
 ![](screenshots/vSwitch/settings.png)
 ![](screenshots/vSwitch/settings2.png)
 ![](screenshots/vSwitch/settings3.png)
@@ -49,6 +50,7 @@ The lab consists of 6 virtual machines:
 - Hosted DNS server
 - Enforced firewall policies
 - Blocked communication between VLAN 10 and VLAN 20
+
 ![](screenshots/server1/settings.png)
 ![](screenshots/server1/settings2.png)
 ![](screenshots/server1/ip.png)
@@ -62,6 +64,7 @@ The lab consists of 6 virtual machines:
 - Hosted an internal website using NGINX
 - Configured local domain resolution
 - Accessible by both VLANs using DNS
+
 ![](screenshots/server2/settings.png)
 ![](screenshots/server2/site.png)
 ![](screenshots/server2/html.png)
@@ -73,6 +76,7 @@ The lab consists of 6 virtual machines:
 ### 4. Server 3
 - Configured RAID 5 storage
 - Hosted SMB network shares
+
 ![](screenshots/server3/settings.png)
 ![](screenshots/server3/mdadm.png)
 ![](screenshots/server3/mdstat.png)
@@ -98,4 +102,12 @@ The lab consists of 6 virtual machines:
 ![](screenshots/client2/block.png)
 ![](screenshots/client2/dns.png)
 
-## Skills Demonstrated
+## Key Learning Outcomes
+- Built a segmented enterprise-style network from scratch.
+- Configured Linux as a router and firewall.
+- Implemented VLAN-based network isolation.
+- Deployed DNS and DHCP infrastructure.
+- Hosted internal services using NGINX.
+- Configured redundant RAID 5 storage.
+- Implemented SMB file sharing.
+- Validated connectivity, service availability, and firewall enforcement.
