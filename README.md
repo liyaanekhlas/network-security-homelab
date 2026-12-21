@@ -3,7 +3,7 @@
 ## Overview
 This project demonstrates the deployment of a small enterprise network inside a virtualized environment.
 
-- The lab consists of 6 virtual machines:
+The lab consists of 6 virtual machines:
 1. **vSwitch** - OpenVSwitch
 2. **Server 1** - Router, Firewall, DHCP and DNS
 3. **Server 2** - NGINX Web Server
@@ -18,6 +18,9 @@ This project demonstrates the deployment of a small enterprise network inside a 
 | 192.168.3.0/24 | VLAN 10 |
 | 192.168.4.0/24 | VLAN 20 |
 
+## Network Topology
+
+
 ## Security Objectives
 - Network segmentation using VLANs
 - Controlled inter-network routing
@@ -30,6 +33,7 @@ This project demonstrates the deployment of a small enterprise network inside a 
 
 ## Configuration and Validation
 ### 1. vSwitch
+- Configured OpenVSwitch 
 ![](screenshots/vSwitch/settings.png)
 ![](screenshots/vSwitch/settings2.png)
 ![](screenshots/vSwitch/settings3.png)
@@ -39,6 +43,12 @@ This project demonstrates the deployment of a small enterprise network inside a 
 ---
 
 ### 2. Server 1
+- Routed Internet traffic
+- Configured Network Address Translation (NAT)
+- Hosted DHCP server
+- Hosted DNS server
+- Enforced firewall policies
+- Blocked communication between VLAN 10 and VLAN 20
 ![](screenshots/server1/settings.png)
 ![](screenshots/server1/settings2.png)
 ![](screenshots/server1/ip.png)
@@ -49,6 +59,9 @@ This project demonstrates the deployment of a small enterprise network inside a 
 ---
 
 ### 3. Server 2
+- Hosted an internal website using NGINX
+- Configured local domain resolution
+- Accessible by both VLANs using DNS
 ![](screenshots/server2/settings.png)
 ![](screenshots/server2/site.png)
 ![](screenshots/server2/html.png)
@@ -58,6 +71,8 @@ This project demonstrates the deployment of a small enterprise network inside a 
 ---
 
 ### 4. Server 3
+- Configured RAID 5 storage
+- Hosted SMB network shares
 ![](screenshots/server3/settings.png)
 ![](screenshots/server3/mdadm.png)
 ![](screenshots/server3/mdstat.png)
