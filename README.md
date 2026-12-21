@@ -29,7 +29,7 @@ This project demonstrates the deployment of a small enterprise network inside a 
 ---
 
 ## Configuration and Validation
-### vSwitch
+### - vSwitch
 ![](screenshots/vSwitch/settings.png)
 ![](screenshots/vSwitch/settings2.png)
 ![](screenshots/vSwitch/settings3.png)
@@ -38,7 +38,7 @@ This project demonstrates the deployment of a small enterprise network inside a 
 
 ---
 
-### Server 1
+### - Server 1
 ![](screenshots/server1/settings.png)
 ![](screenshots/server1/settings2.png)
 ![](screenshots/server1/ip.png)
@@ -48,7 +48,7 @@ This project demonstrates the deployment of a small enterprise network inside a 
 
 ---
 
-### Server 2
+### - Server 2
 ![](screenshots/server2/settings.png)
 ![](screenshots/server2/site.png)
 ![](screenshots/server2/html.png)
@@ -57,7 +57,7 @@ This project demonstrates the deployment of a small enterprise network inside a 
 
 ---
 
-### Server 3
+### - Server 3
 ![](screenshots/server3/settings.png)
 ![](screenshots/server3/mdadm.png)
 ![](screenshots/server3/mdstat.png)
@@ -65,7 +65,7 @@ This project demonstrates the deployment of a small enterprise network inside a 
 
 ---
 
-### Client 1
+### - Client 1
 ![](screenshots/client1/settings.png)
 ![](screenshots/client1/ip.png)
 ![](screenshots/client1/interfaces.png)
@@ -75,7 +75,7 @@ This project demonstrates the deployment of a small enterprise network inside a 
 
 ---
 
-### Client 2
+### - Client 2
 ![](screenshots/client2/settings.png)
 ![](screenshots/client2/ip.png)
 ![](screenshots/client2/interfaces.png)
